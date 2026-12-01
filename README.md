@@ -18,15 +18,15 @@ You can find me as **@mijndert** most places, with a longer home at [mijndertstu
 The latest blog posts on my website.
 
 <!-- BLOGPOSTS:START -->
+- [Note from November 30, 2026](https://mijndertstuij.nl/notes/another-redesign/)
 - [Weeknotes 43 - 2026](https://mijndertstuij.nl/weeknotes/43-2026/)
 - [Weeknotes 38 - 2026](https://mijndertstuij.nl/weeknotes/38-2026/)
 - [Weeknotes 36 - 2026](https://mijndertstuij.nl/weeknotes/36-2026/)
 - [Weeknotes 35 - 2026](https://mijndertstuij.nl/weeknotes/35-2026/)
-- [I'm making CalAction free to use](https://mijndertstuij.nl/posts/making-calaction-free/)
 <!-- BLOGPOSTS:END -->
 
 # Statistics
 
 Joined Github **15** years ago.
 
-Since then I pushed **1853** commits, opened **27** issues, submitted **71** pull requests, received **84** stars across **27** personal projects and contributed to **1** public repositories.
+Since then I pushed **1865** commits, opened **27** issues, submitted **68** pull requests, received **84** stars across **27** personal projects and contributed to **2** public repositories.
