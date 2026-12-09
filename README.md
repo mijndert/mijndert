@@ -18,15 +18,15 @@ You can find me as **@mijndert** most places, with a longer home at [mijndertstu
 The latest blog posts on my website.
 
 <!-- BLOGPOSTS:START -->
+- [Platform engineering, continued](https://mijndertstuij.nl/posts/platform-engineering-contd/)
 - [Note from November 30, 2026](https://mijndertstuij.nl/notes/another-redesign/)
 - [Weeknotes 43 - 2026](https://mijndertstuij.nl/weeknotes/43-2026/)
 - [Weeknotes 38 - 2026](https://mijndertstuij.nl/weeknotes/38-2026/)
 - [Weeknotes 36 - 2026](https://mijndertstuij.nl/weeknotes/36-2026/)
-- [Weeknotes 35 - 2026](https://mijndertstuij.nl/weeknotes/35-2026/)
 <!-- BLOGPOSTS:END -->
 
 # Statistics
 
 Joined Github **15** years ago.
 
-Since then I pushed **1876** commits, opened **27** issues, submitted **68** pull requests, received **83** stars across **27** personal projects and contributed to **2** public repositories.
+Since then I pushed **1879** commits, opened **27** issues, submitted **69** pull requests, received **83** stars across **28** personal projects and contributed to **3** public repositories.
